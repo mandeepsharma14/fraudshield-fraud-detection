@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fraudshield-fraud-detection
+    env: python
+    buildCommand: "pip install -r requirements.txt && python3 ml/pipelines/train.py"
+    startCommand: "python3 backend/app.py"
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: 3.11.0

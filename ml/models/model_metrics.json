@@ -1,0 +1,121 @@
+{
+  "version": "2.0.0",
+  "trained_at": "2026-03-27T01:56:28.993257",
+  "best_model": "Random Forest",
+  "optimal_threshold": 0.741012806637807,
+  "models": {
+    "Gradient Boosting": {
+      "ap": 1.0,
+      "auc": 0.9999999999999999,
+      "f1": 1.0,
+      "prec": 1.0,
+      "rec": 1.0
+    },
+    "Random Forest": {
+      "ap": 1.0000000000000002,
+      "auc": 1.0,
+      "f1": 1.0,
+      "prec": 1.0,
+      "rec": 1.0
+    },
+    "Logistic Regression": {
+      "ap": 0.9999150526673463,
+      "auc": 0.9999984285031808,
+      "f1": 0.9953917050691244,
+      "prec": 0.9908256880733946,
+      "rec": 1.0
+    },
+    "Isolation Forest": {
+      "ap": 0.9865077230878392,
+      "auc": 0.9997014156043348,
+      "f1": 0.8617886178861789,
+      "prec": 0,
+      "rec": 0,
+      "is_unsupervised": true
+    }
+  },
+  "feature_importance": [
+    [
+      "distance_from_home_km",
+      0.18904860387595668
+    ],
+    [
+      "distance_from_last_km",
+      0.17804462671433322
+    ],
+    [
+      "days_since_card_issued",
+      0.15259014397770612
+    ],
+    [
+      "merchant_risk_score",
+      0.12090285445586542
+    ],
+    [
+      "txn_count_24hr",
+      0.10295141059001964
+    ],
+    [
+      "txn_count_1hr",
+      0.06734158921091156
+    ],
+    [
+      "is_high_risk_mcc",
+      0.03437681472197664
+    ],
+    [
+      "failed_attempts_24hr",
+      0.03063990070950572
+    ],
+    [
+      "is_new_device",
+      0.0286765025797727
+    ],
+    [
+      "merchant_familiarity",
+      0.02109415603978733
+    ],
+    [
+      "is_new_country",
+      0.019632979952185173
+    ],
+    [
+      "txn_amount_1hr",
+      0.01522762194887226
+    ],
+    [
+      "txn_amount_24hr",
+      0.009697679477297992
+    ],
+    [
+      "log_amt_24hr",
+      0.009127216605910097
+    ],
+    [
+      "card_present",
+      0.006054446356696306
+    ],
+    [
+      "is_online",
+      0.004751205823261101
+    ],
+    [
+      "days_since_last_txn",
+      0.0031130885260190143
+    ],
+    [
+      "is_international",
+      0.0029021523392060737
+    ],
+    [
+      "amount",
+      0.0011060247995770085
+    ],
+    [
+      "is_night",
+      0.0007863737449293647
+    ]
+  ],
+  "training_size": 30000,
+  "fraud_rate": 0.018
+}
